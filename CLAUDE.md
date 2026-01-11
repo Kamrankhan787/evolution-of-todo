@@ -1,17 +1,15 @@
-# CLAUDE.md
-
-## Project: Evolution of Todo
-Phase: I (In-Memory CLI)
+# CLAUDE.md - Development Guide
 
 ## Build & Run
 - Run locally: `python main.py`
+- Setup: No external dependencies for Phase I.
 
-## Architecture
-- `src/todo_app/models`: Data structures
-- `src/todo_app/services`: Business logic
-- `src/todo_app/cli`: Presentation layer
+## Code Standards
+- Follow the **Global Constitution** in `sp.constitution`.
+- Strict **Spec-Driven Development** (SDD).
+- Follow Clean Architecture: Models → Services → CLI.
+- No persistence, external APIs, or intermediate features in Phase I.
 
-## Coding Guidelines
-- Follow `sp.constitution` (Spec-Driven Development)
-- Strict type hinting
-- No external dependencies (Standard Library only for Phase I)
+## Commands
+- Run app: `python main.py`
+- Check structure: `ls -R`

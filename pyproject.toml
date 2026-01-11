@@ -1,10 +1,10 @@
 [project]
-name = "todo_app"
+name = "evolution-of-todo"
 version = "0.1.0"
-description = "Evolution of Todo - Phase I"
+description = "Phase I: In-Memory Todo CLI"
+requires-python = ">=3.10"
 dependencies = []
-requires-python = ">=3.13"
 
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+[tool.setuptools]
+packages = ["todo_app"]
+package-dir = {"" = "src"}

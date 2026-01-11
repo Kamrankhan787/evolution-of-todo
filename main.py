@@ -1,13 +1,9 @@
-from src.todo_app.services.todo_service import TodoService
-from src.todo_app.cli.menu import CLIHandler
+from todo_app.cli.menu import MainMenu
 
 def main():
-    service = TodoService()
-    app = CLIHandler(service)
-    try:
-        app.run()
-    except KeyboardInterrupt:
-        print("\nExiting...")
+    """Main entry point for the Evolution of Todo Phase I application."""
+    app = MainMenu()
+    app.run()
 
 if __name__ == "__main__":
     main()
